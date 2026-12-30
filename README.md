@@ -1,4 +1,4 @@
-# ugchooks.app
+# UGCHooks
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,124 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ugchooks.app is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://ugchooks.app/
+UGCHooks (ugchooks.app) is a UGC content generator for TikTok and Instagram: paste a product link and it writes ready-to-post slideshows, Instagram carousels, reaction hook videos laid over lifelike reaction clips, and GIF memes, with captions and hashtags, no editing required. It offers integrations for Claude, ChatGPT and n8n through an OAuth-secured remote MCP server at https://ugchooks.app/mcp that can read your profile and credits, list and fetch batches, create batches from product links and write further posts.
+
+**Areas:** Company · UGC · Content Generation · TikTok · Instagram · Social Media Marketing · Video · MCP · AI
+
+## UGCHooks on APIs.io
+
+Everything profiled for UGCHooks is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ugchooks-app/](https://apis.io/providers/ugchooks-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [UGCHooks MCP Server](https://apis.io/apis/ugchooks-app/ugchooks-mcp-server/) — OAuth-secured remote MCP server for Claude, ChatGPT and any compatible client, exposing five tools (get_profile, list_batches, get_batch, create_batch,…
+- [UGCHooks REST API](https://apis.io/apis/ugchooks-app/ugchooks-rest-api/) — OAuth REST API used by the n8n-nodes-ugchooks community node, offering the same operations as the MCP server (Account Get, Batch Create, Batch Get, Batch…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [UGCHooks Authentication](https://apis.io/security/ugchooks-app/ugchooks-app-authentication/)
+- [UGCHooks Domain Security](https://apis.io/security/ugchooks-app/ugchooks-app-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [UGCHooks Scopes](https://apis.io/scopes/ugchooks-app/ugchooks-app-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [UGCHooks Plans Pricing](https://apis.io/plans/ugchooks-app/ugchooks-app-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [UGCHooks Rate Limits](https://apis.io/rate-limits/ugchooks-app/ugchooks-app-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://ugchooks.app/)
+- [Documentation](https://ugchooks.app/guides/)
+- [Pricing](https://ugchooks.app/#pricing)
+- [Terms of service](https://ugchooks.app/terms/)
+- [Privacy policy](https://ugchooks.app/privacy/)
+- [GitHub](https://github.com/ugchooks)
+
+## API Evangelist rating
+
+**Kin Score 29.5** — thin · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 21.9 |
+| Developer ergonomics | 32.6 |
+| Access clarity | 59.1 |
+
+**Agent readiness 26.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 22.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ugchooks-app/](https://apis.io/providers/ugchooks-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for UGCHooks: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ugchooks-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
